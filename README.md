@@ -247,7 +247,7 @@ Terdapat **19 tes** yang mencakup alur reservasi, penerbitan tagihan (tidak gand
 1. Unggah proyek ke repository GitHub.
 2. Di [render.com](https://render.com), pilih **New → Blueprint** lalu pilih repository ini (atau buat Web Service manual dengan Build `pip install -r requirements.txt` dan Start `python main.py`).
 3. Isi `DATABASE_URL` di dashboard Render. Nilai ini sengaja tidak ditulis di `render.yaml` agar tidak bocor ke GitHub.
-4. Buka alamat [render.com](https://kostflow.onrender.com).
+4. Buka alamat [https://kostflow.onrender.com](https://kostflow.onrender.com).
 
 Endpoint `/healthz` tersedia untuk layanan ping (UptimeRobot, cron-job.org) agar server tidak tertidur dan database Supabase tidak di-pause.
 
